@@ -1,6 +1,6 @@
 # Análise da Sazonalidade de Queimadas no Brasil
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/data-rod/brazil-fire-seasonality/blob/main/Sazonalidade_Queimadas.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/data-rod/brazil-fire-seasonality/blob/main/Sazonalidade_BDQueimadas.ipynb) 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![BigQuery](https://img.shields.io/badge/Google-BigQuery-yellow)
 ![Status](https://img.shields.io/badge/Status-Completed-success)
